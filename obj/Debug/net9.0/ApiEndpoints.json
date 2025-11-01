@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "RepositoryLaptop.Controllers.LaptopController",
+    "Method": "Add",
+    "RelativePath": "api/Laptop/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "lap",
+        "Type": "RepositoryLaptop.Models.Laptop",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RepositoryLaptop.Controllers.LaptopController",
+    "Method": "Delete",
+    "RelativePath": "api/Laptop/Delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RepositoryLaptop.Controllers.LaptopController",
+    "Method": "GetAll",
+    "RelativePath": "api/Laptop/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RepositoryLaptop.Controllers.LaptopController",
+    "Method": "GetById",
+    "RelativePath": "api/Laptop/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RepositoryLaptop.Controllers.LaptopController",
+    "Method": "Update",
+    "RelativePath": "api/Laptop/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "lap",
+        "Type": "RepositoryLaptop.Models.Laptop",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
